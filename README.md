@@ -1,6 +1,6 @@
 # Acervo da Reforma
 
-[![Acervo da Reforma: a sua IA cita a lei de hoje?](guia/assets/banner.jpg)](https://inematds.github.io/acervo-reforma/guia/)
+[![Acervo da Reforma: a sua IA cita a lei de hoje?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@
 
 ## 📖 Guia de uso
 
-Guia completo, sem nada técnico: **https://inematds.github.io/acervo-reforma/guia/**
+Guia completo, sem nada técnico: **https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/**
 
 - Ler os textos: [normas/README.md](normas/README.md)
 - Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
@@ -22,7 +22,7 @@ Guia completo, sem nada técnico: **https://inematds.github.io/acervo-reforma/gu
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/acervo-reforma (o README e o AGENTS.md). Me explique em linguagem simples o que ele tem e o que ele não tem. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o acervo numa pasta minha e teste a busca com a pergunta "advogado tem redução de alíquota do IBS?". Depois, para cada pergunta minha sobre a reforma tributária, procure no acervo antes de responder, siga as regras do AGENTS.md e me dê: a resposta em linguagem simples, a norma e o artigo, o trecho copiado, desde quando a regra vale e o link da fonte oficial. Se não achar no acervo, diga que não achou. Não responda de memória.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-acervo-reforma (o README e o AGENTS.md). Me explique em linguagem simples o que ele tem e o que ele não tem. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o acervo numa pasta minha e teste a busca com a pergunta "advogado tem redução de alíquota do IBS?". Depois, para cada pergunta minha sobre a reforma tributária, procure no acervo antes de responder, siga as regras do AGENTS.md e me dê: a resposta em linguagem simples, a norma e o artigo, o trecho copiado, desde quando a regra vale e o link da fonte oficial. Se não achar no acervo, diga que não achou. Não responda de memória.
 ```
 
 ## O que tem dentro
@@ -69,7 +69,7 @@ Leia com cuidado: é um teste pequeno, escrito por nós, com perguntas de respos
 | 6 | Ato novo na fonte (saída 2 do passo 5) | incluir em `normas.json` e voltar ao passo 2 | 🧠 sessão com o Nei |
 | 7 | Responder perguntas com o artigo | `python3 acervo/buscar.py "assunto"` | 🤖 a sua IA, pelas regras do `AGENTS.md` |
 | 8 | Medir com e sem o acervo | `.venv/bin/python testes/medir.py --modelo <modelo>` | 🤖 `claude -p` |
-| 9 | Atualizar o guia e as traduções | ferramentas internas do INEMA, fora deste repositório; não fazem falta para usar o acervo | 🧠 sessão com o Nei + 🤖 tradutor |
+| 9 | Atualizar o guia e as traduções | ferramentas internas do ARCKHÉ AI, fora deste repositório; não fazem falta para usar o acervo | 🧠 sessão com o Nei + 🤖 tradutor |
 
 ## Instalação técnica
 
@@ -78,7 +78,7 @@ Leia com cuidado: é um teste pequeno, escrito por nós, com perguntas de respos
 Python 3.10 ou mais novo, sem nenhuma dependência:
 
 ```bash
-git clone https://github.com/inematds/acervo-reforma.git
+git clone https://github.com/linnoff88-dev/arckhe-acervo-reforma.git
 cd acervo-reforma
 python3 acervo/buscar.py "split payment"
 python3 acervo/buscar.py --artigo 47 --norma res-cgibs-6     # mostra o original e a redação nova

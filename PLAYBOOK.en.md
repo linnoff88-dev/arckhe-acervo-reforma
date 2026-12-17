@@ -60,7 +60,7 @@ Three terms come up throughout. A **hash** is a file’s fingerprint and changes
 **Who does it** — 🧠 you
 
 ```bash
-git clone https://github.com/inematds/acervo-reforma && cd acervo-reforma
+git clone https://github.com/linnoff88-dev/arckhe-acervo-reforma && cd acervo-reforma
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 

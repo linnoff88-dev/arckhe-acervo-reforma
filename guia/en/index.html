@@ -1,35 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Acervo da Reforma — your AI answers with the article in effect today</title>
 <meta name="description" content="Does your AI cite today’s law or the version it memorized? The official text of Brazil’s tax reform is cleaned up and organized into sections so your AI can cite the law and article. Free.">
 <meta property="og:title" content="Does your AI cite today’s law or the version it memorized?">
-<meta property="og:description" content="The official text of Brazil’s tax reform, ready for your AI to cite the article. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/acervo-reforma/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/acervo-reforma/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/acervo-reforma/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/acervo-reforma/guia/es/">
+<meta property="og:description" content="The official text of Brazil’s tax reform, ready for your AI to cite the article. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -295,7 +296,7 @@
 .troca .velho i{position:absolute;left:14%;right:14%;top:66%;height:4px;background:var(--bad);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform .5s}
 .troca .velho i.on{transform:scaleX(1)}
 .troca .selo{margin:8px 0;font:600 .78rem Sora,sans-serif;color:var(--bad)}
-.troca .novo{background:var(--fill);color:#0c0c10;border-color:transparent}.troca .novo small{color:#3a3108}
+.troca .novo{background:var(--fill);color:#0a0a14;border-color:transparent}.troca .novo small{color:#3a3108}
 .ronda{list-style:none;margin:0;padding:0 0 0 14px;border-left:3px solid var(--line);display:grid;gap:10px}
 .ronda li{display:flex;gap:10px;align-items:baseline;font-size:.9rem}
 .ronda b{min-width:5.6em;font:700 .84rem Sora,sans-serif}
@@ -307,9 +308,7 @@
   <span class="marca">
     <a class="logo" href="#top">📚 Acervo da Reforma</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">4 guarantees</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -327,7 +326,7 @@
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and get started</a>
-<a class="btn ghost" href="https://github.com/inematds/acervo-reforma/blob/main/normas/README.md">View the legal texts</a>
+<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/README.md">View the legal texts</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and open to everyone. Just paste a prompt into Claude Code or Codex. No coding needed. <a href="#no-chat">Only use AI chat? That works too.</a></span></li>
@@ -530,7 +529,7 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you install</p>
 <h2>What you need and what the archive doesn’t promise</h2>
-<p class="sub"><strong>Just want to read? The texts are in Portuguese, as published.</strong> You can open the texts in your browser, even on your phone. <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/README.md" target="_blank" rel="noopener">See the laws and regulations</a>.</p>
+<p class="sub"><strong>Just want to read? The texts are in Portuguese, as published.</strong> You can open the texts in your browser, even on your phone. <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/README.md" target="_blank" rel="noopener">See the laws and regulations</a>.</p>
 <div class="duas">
 <div class="bloco">
 <h3>What you need</h3>
@@ -565,13 +564,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the https://github.com/inematds/acervo-reforma repository, including its README and AGENTS.md. Explain in plain English what it covers and what it leaves out. Don't install or change anything before I approve. Once I approve, download the archive to a folder on my computer and test the search with this question: "advogado tem redução de alíquota do IBS?" (do lawyers get a lower IBS rate?) The texts are in Portuguese, so search with Portuguese legal terms. After that, search the archive before answering any question I ask about the tax reform, and answer in English. Follow the rules in AGENTS.md. Give me a plain-English answer, name the law or regulation and article, quote the relevant passage, tell me when the rule takes effect, and link to the official source. If you can't find the answer in the archive, say so. Don't answer from memory.</pre>
+<pre id="pedidoTxt">Read the https://github.com/linnoff88-dev/arckhe-acervo-reforma repository, including its README and AGENTS.md. Explain in plain English what it covers and what it leaves out. Don't install or change anything before I approve. Once I approve, download the archive to a folder on my computer and test the search with this question: "advogado tem redução de alíquota do IBS?" (do lawyers get a lower IBS rate?) The texts are in Portuguese, so search with Portuguese legal terms. After that, search the archive before answering any question I ask about the tax reform, and answer in English. Follow the rules in AGENTS.md. Give me a plain-English answer, name the law or regulation and article, quote the relevant passage, tell me when the rule takes effect, and link to the official source. If you can't find the answer in the archive, say so. Don't answer from memory.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Want to use it without installing anything?</h3><p class="mut">You can use the chat you already use. <a href="#no-chat">See how below</a>.</p></div>
-<div class="bloco"><h3>Where do I download it?</h3><p class="mut">There’s no installer: your AI tool copies the folder for you. You can find the repository at <a href="https://github.com/inematds/acervo-reforma" target="_blank" rel="noopener">github.com/inematds/acervo-reforma</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/acervo-reforma/blob/main/README.en.md" target="_blank" rel="noopener">README</a> lists the commands and files. To build it from scratch, see the <a href="https://github.com/inematds/acervo-reforma/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Where do I download it?</h3><p class="mut">There’s no installer: your AI tool copies the folder for you. You can find the repository at <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-acervo-reforma</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/README.en.md" target="_blank" rel="noopener">README</a> lists the commands and files. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 <div id="no-chat" style="margin-top:34px;scroll-margin-top:80px">
 <h3>Only use chat? Here's how</h3>
@@ -579,15 +578,15 @@
 <li><p>Open the file on your topic in Law 214, the main law.</p></li>
 </ol>
 <ul class="tres-j">
-<li><p>tax credits, invoices, payments, and refunds: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/01-livro-i-titulo-i.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>basic groceries and tax refunds for low-income families: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/03-livro-i-titulo-iii.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>reduced tax rates for health care, education, lawyers, and accountants: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/04-livro-i-titulo-iv.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>real estate, restaurants, hotels, fuel, and banks: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/05-livro-i-titulo-v.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>what changes from 2026 to 2033: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/08-livro-i-titulo-viii.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>list of foods taxed at zero: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/19-anexo-i.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>list of what the Selective Tax covers: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/35-anexo-xvii.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>Selective Tax rules: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/lc-214/10-livro-ii-titulo-ii.md" target="_blank" rel="noopener">open the file</a></p></li>
-<li><p>another topic, law, or regulation: <a href="https://github.com/inematds/acervo-reforma/blob/main/normas/README.md" target="_blank" rel="noopener">see the full list</a></p></li>
+<li><p>tax credits, invoices, payments, and refunds: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/01-livro-i-titulo-i.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>basic groceries and tax refunds for low-income families: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/03-livro-i-titulo-iii.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>reduced tax rates for health care, education, lawyers, and accountants: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/04-livro-i-titulo-iv.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>real estate, restaurants, hotels, fuel, and banks: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/05-livro-i-titulo-v.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>what changes from 2026 to 2033: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/08-livro-i-titulo-viii.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>list of foods taxed at zero: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/19-anexo-i.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>list of what the Selective Tax covers: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/35-anexo-xvii.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>Selective Tax rules: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/lc-214/10-livro-ii-titulo-ii.md" target="_blank" rel="noopener">open the file</a></p></li>
+<li><p>another topic, law, or regulation: <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/README.md" target="_blank" rel="noopener">see the full list</a></p></li>
 </ul>
 <ol class="tres" start="2" style="counter-reset:c 1">
 <li><p>At the top right of the file, click the down arrow labeled "Download raw file" to save it to your computer.</p></li>
@@ -623,7 +622,7 @@
 <div class="numero"><b>0 → 27</b><span>answers from Haiku 5.5 that cited the right article. Even with the archive, 3 answers missed the right citation. Always double-check.</span></div>
 <div class="numero"><b>7 out of 7</b><span>legal texts matched the originals in two consecutive checks. The comparison covered 2.79 million letters.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">We ran this small test using short-answer questions. Six of the 15 cover rules introduced or changed in 2026. The questions, answer key, and all the answers are in the <a href="https://github.com/inematds/acervo-reforma/tree/main/testes" target="_blank" rel="noopener">test folder</a>.</p>
+<p class="sub" style="font-size:.93rem">We ran this small test using short-answer questions. Six of the 15 cover rules introduced or changed in 2026. The questions, answer key, and all the answers are in the <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/tree/main/testes" target="_blank" rel="noopener">test folder</a>.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -641,9 +640,9 @@
 
 <section class="fecho"><div class="wrap">
 <h2>The last time you asked about tax reform, did your AI show you the article?</h2>
-<p>Acervo da Reforma is free at inema.club, right on the web.</p>
+<p>Acervo da Reforma is free at arckhe, right on the web.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="https://github.com/inematds/acervo-reforma/blob/main/normas/README.md" target="_blank" rel="noopener">Read the legal texts</a> <span>·</span> <a href="https://github.com/inematds/acervo-reforma/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> <span>·</span> <a href="https://github.com/inematds/acervo-reforma" target="_blank" rel="noopener">The archive on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/normas/README.md" target="_blank" rel="noopener">Read the legal texts</a> <span>·</span> <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> <span>·</span> <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma" target="_blank" rel="noopener">The archive on GitHub</a></p>
 <p class="tresv"><span>This is an unofficial archive. Check Brazil’s Official Gazette.</span></p>
 </div></section>
 
@@ -651,9 +650,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Acervo da Reforma · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/acervo-reforma" target="_blank" rel="noopener">GitHub</a>
+    <span>Acervo da Reforma · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-acervo-reforma" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

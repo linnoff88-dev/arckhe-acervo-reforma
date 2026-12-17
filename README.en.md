@@ -1,6 +1,6 @@
 # Acervo da Reforma
 
-[![Acervo da Reforma: Does your AI cite the law currently in effect?](guia/assets/banner-en.jpg)](https://inematds.github.io/acervo-reforma/guia/en/)
+[![Acervo da Reforma: Does your AI cite the law currently in effect?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@
 
 ## 📖 User Guide
 
-Complete guide in plain language: **https://inematds.github.io/acervo-reforma/guia/en/**
+Complete guide in plain language: **https://linnoff88-dev.github.io/arckhe-acervo-reforma/guia/en/**
 
 - Read the legal texts: [normas/README.md](normas/README.md)
 - Build from scratch: [PLAYBOOK.en.md](PLAYBOOK.en.md)
@@ -22,7 +22,7 @@ Complete guide in plain language: **https://inematds.github.io/acervo-reforma/gu
 Open Claude Code or Codex in a folder of your own and paste the following:
 
 ```text
-Read the README and AGENTS.md in the repository at https://github.com/inematds/acervo-reforma. Explain in plain language what the repository contains and what it leaves out. Don't install or change anything before I approve. Once I approve, download the archive into a folder of mine and test the search with the question "advogado tem redução de alíquota do IBS?" (do lawyers get a lower rate of IBS, a Brazilian consumption tax?). The texts are in Portuguese, so search with Portuguese legal terms and answer in English. Then, for every question I ask about tax reform, search the archive before answering and follow the rules in AGENTS.md. Give me a plain-language answer, the legal provision and article number, a direct quote from the text, the date the rule takes effect, and a link to the official source. If you can’t find the answer in the archive, say so. Don’t answer from memory.
+Read the README and AGENTS.md in the repository at https://github.com/linnoff88-dev/arckhe-acervo-reforma. Explain in plain language what the repository contains and what it leaves out. Don't install or change anything before I approve. Once I approve, download the archive into a folder of mine and test the search with the question "advogado tem redução de alíquota do IBS?" (do lawyers get a lower rate of IBS, a Brazilian consumption tax?). The texts are in Portuguese, so search with Portuguese legal terms and answer in English. Then, for every question I ask about tax reform, search the archive before answering and follow the rules in AGENTS.md. Give me a plain-language answer, the legal provision and article number, a direct quote from the text, the date the rule takes effect, and a link to the official source. If you can’t find the answer in the archive, say so. Don’t answer from memory.
 ```
 
 ## What's inside
@@ -69,7 +69,7 @@ Interpret these results with care. We wrote this small test using short-answer q
 | 6 | New legal act at the source (exit code 2 from step 5) | add it to `normas.json` and return to step 2 | 🧠 session with Nei |
 | 7 | Answer questions by citing the relevant article | `python3 acervo/buscar.py "topic in Portuguese"` | 🤖 your AI, following the rules in `AGENTS.md` |
 | 8 | Measure performance with and without the archive | `.venv/bin/python testes/medir.py --modelo <model>` | 🤖 `claude -p` |
-| 9 | Update the guide and translations | internal INEMA tools outside this repository (optional for using the archive) | 🧠 session with Nei + 🤖 translator |
+| 9 | Update the guide and translations | internal ARCKHÉ AI tools outside this repository (optional for using the archive) | 🧠 session with Nei + 🤖 translator |
 
 ## Technical setup
 
@@ -78,7 +78,7 @@ Interpret these results with care. We wrote this small test using short-answer q
 Python 3.10 or later, with no dependencies:
 
 ```bash
-git clone https://github.com/inematds/acervo-reforma.git
+git clone https://github.com/linnoff88-dev/arckhe-acervo-reforma.git
 cd acervo-reforma
 python3 acervo/buscar.py "split payment"
 python3 acervo/buscar.py --artigo 47 --norma res-cgibs-6     # shows the original and revised wording

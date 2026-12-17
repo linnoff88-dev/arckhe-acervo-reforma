@@ -60,7 +60,7 @@ Tres términos que aparecen con frecuencia. El **hash** es la huella digital del
 **Quién lo hace:** 🧠 tú
 
 ```bash
-git clone https://github.com/inematds/acervo-reforma && cd acervo-reforma
+git clone https://github.com/linnoff88-dev/arckhe-acervo-reforma && cd acervo-reforma
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 

@@ -60,7 +60,7 @@ Três palavras que voltam sempre: **hash** é uma impressão digital do arquivo,
 **Quem faz:** 🧠 você
 
 ```bash
-git clone https://github.com/inematds/acervo-reforma && cd acervo-reforma
+git clone https://github.com/linnoff88-dev/arckhe-acervo-reforma && cd acervo-reforma
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
